@@ -1,4 +1,4 @@
-import type { Role } from "@prisma/client";
+import type { Role } from "./enums.js";
 
 export interface JwtPayload {
   userId: string;
@@ -7,7 +7,7 @@ export interface JwtPayload {
 
 export interface AuthUser {
   id: string;
-  name: string;
+  name: string | null;
   email: string;
   role: Role;
 }

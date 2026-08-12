@@ -1,5 +1,6 @@
 import prisma from "../config/db.js";
-import type { CustomerStatus, CustomerType, Prisma } from "@prisma/client";
+import type { Prisma } from "@prisma/client";
+import type { CustomerStatus, CustomerType } from "../types/enums.js";
 import { createError } from "../middleware/error.middleware.js";
 
 export interface CustomerQuery {

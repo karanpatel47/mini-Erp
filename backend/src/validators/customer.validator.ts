@@ -1,4 +1,4 @@
-import type { CustomerStatus, CustomerType } from "@prisma/client";
+import type { CustomerStatus, CustomerType } from "../types/enums.js";
 
 const VALID_TYPES: CustomerType[] = ["RETAIL", "WHOLESALE", "DISTRIBUTOR"];
 const VALID_STATUSES: CustomerStatus[] = ["LEAD", "ACTIVE", "INACTIVE"];

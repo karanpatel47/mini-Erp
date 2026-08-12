@@ -1,7 +1,7 @@
 import type { Request, Response, NextFunction } from "express";
 import { sendSuccess, sendPaginated } from "../utils/response.js";
 import { listCustomers, getCustomer, createCustomer, updateCustomer, deleteCustomer, addFollowUp, getFollowUps, getCustomerChallans } from "../services/customer.service.js";
-import type { CustomerStatus, CustomerType } from "@prisma/client";
+import type { CustomerStatus, CustomerType } from "../types/enums.js";
 
 export async function list(req: Request, res: Response, next: NextFunction): Promise<void> {
   try {
